@@ -1,0 +1,65 @@
+﻿.badge:empty {
+    display: block !important;
+}
+
+.CenterAlign {
+    text-align: center;
+}
+
+.RightAlign {
+    text-align: right;
+}
+
+.LeftAlign {
+    text-align: left;
+}
+
+.Srno {
+    width: 5%;
+}
+
+.ViewDetail {
+    max-width: 7.5em;
+    width: 10.5em;
+}
+
+.EditVoucherDtl {
+    max-width: 10.5em;
+    width: 20.5em;
+}
+
+i.btn-outline-danger.ri-delete-bin-fill {
+    margin-right: 0.5rem;
+}
+
+
+
+.pop-action {
+    max-width: 5em;
+    width: 6em;
+}
+
+.table thead th {
+    background-color: #bfc6de;
+    border-color: black;
+}
+
+.table tbody td {
+    border-color: #987e7e;
+}
+
+.table tfoot td {
+    border-top: solid;
+    border-color: #987e7e;
+}
+
+.table td, .table th {
+    border: 1px solid #ddd;
+}
+#tblLedgerBody, #tblLedgerFoot {
+    background-color: white;
+}
+.btnAcceptBillSubmit
+{
+    display:none;
+}

@@ -1,0 +1,166 @@
+﻿<html>
+<head>
+    <style>
+        .header-table {
+            width: 100%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+            .header-table th, .header-table td {
+                border: 1px solid #ddd;
+                padding: 5px;
+                text-align: left;
+                font-size: 8pt;
+            }
+
+            .header-table th {
+                background-color: transparent; /* Set background color of the upper table headers */
+            }
+
+        .main-table {
+            width: 100%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+            .main-table th, .main-table td {
+                border: 1px solid #ddd;
+                padding: 5px;
+                text-align: center;
+                font-size: 8pt;
+            }
+
+            .main-table th {
+                background-color: #f2f2f2; /* Set background color of the main table headers */
+            }
+
+        .bold-center {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        #logo {
+            position: absolute;
+            top: 2px;
+            left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="logo">
+        <img src="{{ImageLogo}}">
+    </div>
+    <div style="text-align: center; font-size: 20pt;">लोक शिक्षण संचालनालय मध्य प्रदेश.</div>
+    <div style="text-align: center; font-size: 20pt;">गौतम नगर, भोपाल - 462021.</div><br>
+    <hr style="height: 0.5px; border-width: 1px; color: black; background-color: black" />
+    <div class="bold-center">:: <span>ई-सेवा पुस्तिका अनुसार व्यक्तिगत जानकारी</span> :: </div>
+    <table class="header-table" text-align="center">
+        <tr>
+            <th>आदेश क्रमांक:</th>
+            <td>{{OrderNumber}}</td>
+            <th>आदेश दिनाँक:</th>
+            <td>{{sOrderDate}}</td>
+        </tr>
+        <tr>
+            <th>कर्मचारी का नाम</th>
+            <td>{{EmployeeName}}</td>
+            <th>यूनिक आई.डी</th>
+            <td>{{EmpUniqueId}}</td>
+        </tr>
+        <tr>
+            <th>पदनाम</th>
+            <td>{{CurrentDesignation}}</td>
+            <th>क्षेत्र</th>
+            <td>{{Area}}</td>
+        </tr>
+        <tr>
+            <th>ज़िला (कोड)</th>
+            <td>{{CurrentDistrictName}}</td>
+            <th>विकासखण्ड (कोड)</th>
+            <td>{{CurrentBlockName}}</td>
+        </tr>
+        <tr>
+            <th>संकुल का नाम (कोड)</th>
+            <td>{{CurrentSankulCodeAndName}}</td>
+            <th>वर्तमान कार्यालय/संस्था/विद्यालय का नाम (कोड)</th>
+            <td>{{CurrentSchoolCodeAndName}}</td>
+        </tr>
+        <tr>
+            <th>पैनल</th>
+            <td>{{EmpCurrentPanel}}</td>
+            <th>शैक्षणिक योग्यता</th>
+            <td>{{ProfessionalQualification}}</td>
+        </tr>
+        <tr>
+            <th>जन्मतिथि</th>
+            <td>{{DOB}}</td>
+            <th>आयु (वर्तमान की स्थिति में)</th>
+            <td>{{Age}}</td>
+        </tr>       
+        <tr>
+            <th>वर्तमान संस्था में पदस्थी दिनांक</th>
+            <td>{{PostingDate}}</td>
+            <th>कुल अवधि वर्षो में</th>
+            <td>{{DurationinYears}}</td>
+        </tr>
+        
+    </table>   
+    <div class="bold-center"><span>:: नवीन कार्यालय स्थान  ::</span> </div>
+    <table class="header-table" text-align="center">
+        <tr>
+            <th>कर्मचारी का नाम</th>
+            <td>{{EmployeeName}}</td>
+            <th>यूनिक आई.डी</th>
+            <td>{{EmpUniqueId}}</td>
+        </tr>
+        <tr>
+            <th>प्रभावी दिनांक</th>
+            <td>{{sOrderEffectiveDate}}</td>
+            <th>कार्यमुक्त दिनांक</th>
+            <td>{{sOrderRelivingDate}}</td>
+        </tr>
+        <tr>
+            <th>नवीन संकुल कोड</th>
+            <td>{{NewSankulCodeAndName}}</td>
+            <th>नवीन ओ.आई.एस.कोड</th>
+            <td>{{NewSchoolCodeAndName}}</td>
+        </tr>
+        <tr>
+            <th>पैनल समूह</th>
+            <td>{{EmpNewPanel}}</td>
+            <th>ट्रान्सफर निर्देशानुसार</th>
+            <td>{{TransferDirectedBy}}</td>
+        </tr>
+        <tr>
+            <th>नवीन पदस्थापना का जिला</th>
+            <td>{{NewDistrictName}}</td> 
+            <th>टिप्पणी</th>
+            <td>{{OrderRemark}}</td>
+        </tr>
+    </table>
+
+    <br>
+    <p style="font-size: 8pt;">
+        उक्त स्थानांतरण निम्न शर्तों के अधीन रहेगा :- <br>
+        01. संबंधित लोक सेवक का स्थानांतरण आदेश जारी होने पर उसकी ई-सेवा पुस्तिका/सेवा पुस्तिका से स्थानांतरण आदेश में उल्लेखित जानकारी का मिलान करने के उपरांत सही पाए जाने पर ही कार्य मुक्त किया जाए,इसका सम्पूर्ण उत्तरदायित्व संबंधित संकूल प्राचार्य का होगा।<br>
+        02. संबंधित लोक सेवक पदस्थी संस्था में बगैर सूचना के लंबी अवधि से अनुपस्थित होने की स्थिति में स्थानांतरण स्वतः ही निरस्त माना जायेगा।<br>
+        03. स्थानांतरित लोक सेवक,संकुल केंद्र में उपस्थिति देने के उपरांत स्थानान्तरित संस्था में कार्यभार ग्रहण करेगा तथा इनकी लिखित सूचना संकुल केंद्र के माध्यम से विकासखंड शिक्षा अधिकारी को देना सुनिश्चित करेगा।<br>
+        04. स्थानांतरित लोक सेवक अपना सगस्त कार्यभार सौपने के उपरांत ही कार्यमुक्त होंगे।<br>
+        05. यदि संबंधित लोक सेवक अध्यापक संवर्ग का है तथा स्कूल शिक्षा विभाग के अंतर्गत नवीन संवर्ग में नियुक्ति नहीं हुई है ऐसी स्थिति में गह आदेश स्वतः ही निरस्त माना जायेगा।<br>
+        06. संबंधिन लोक सेवक जनजातीय कार्य विभाग द्वारा संचालित शाला में कार्यरत है तो उनका स्थानांतरण स्कूल शिक्षा विभाग में मान्य नहीं होगा तथा यह आदेश स्वतः ही निरस्त माना जायेगा।<br>
+        07. स्थानांतरित लोक सेवक को नियमानुसार कार्यभार ग्रहण अवधि एवं भत्तो की पात्रता होगी।<br>
+        08. कार्यमुक्त होने के पश्चात एवं नवीन पदस्थापना पर कार्यभार ग्रहण करने के मध्य की अवधि में किसी भी प्रकार का अवकाश प्रशासकीय विभाग के माध्यम से सामान्य प्रशासन विभाग का अभिमत प्राप्त करने के पश्चात ही स्वीकृत
+        किया जा सकेगा|
+    </p>
+
+
+    <div style="text-align: right;">
+        (शिल्पा गुप्ता)<br>
+        आयुक्त<br>
+        लोक शिक्षण, मध्य प्रदेश
+    </div>
+
+    </body>
+</html>

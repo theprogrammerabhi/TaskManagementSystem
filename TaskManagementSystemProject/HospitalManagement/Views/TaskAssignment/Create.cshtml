@@ -1,0 +1,158 @@
+﻿@model TaskManagementSystem.Entities.Model.TaskAssignment;
+
+@{
+    ViewData["Title"] = "Create Employee Record";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+<script>
+    if ("@TempData["Message"]" != "") {
+        window.onload = function () {
+            if ("@TempData["Type"]" == "1") {
+                Swal.fire("Success", "@TempData["Message"]", "success");
+            }
+            if ("@TempData["Type"]" == "2") {
+                Swal.fire("Warning", "@TempData["Message"]", "warning");
+            }
+            if ("@TempData["Type"]" == "3") {
+                Swal.fire("Sorry", "@TempData["Message"]", "error");
+            }
+        }
+    }
+</script>
+<div class="row">
+    <div class="col-12">
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between bg-galaxy-transparent">
+            <h4 class="mb-sm-0"></h4>
+            <div class="=page-title-right">
+                <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item">
+                        <span>Home</span>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="#ProcurementPages" data-bs-toggle="collapse" role="button" aria-expanded="false"><span>Master </span></a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="#PRQTransaction" data-bs-toggle="collapse" onclick="SidebarToggle('ProcurementPages')" role="button" aria-expanded="false"><span>Employee Registration </span></a></li>
+
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title"> Task Assignment </h4>
+
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Index" class="btn btn-primary  btn-sm text-white waves-effect waves-primary custom-button"><i class="fa fa-arrow-circle-left"></i> Back to List</a>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="card-body">
+
+        <fieldset>
+            <legend> Task Assignment </legend>
+            <form asp-action="Create" id="FormGramPanchayat" class="pt_upld_page_frm">
+
+
+                @Html.AntiForgeryToken()
+                @* 
+    <div class="form-group">
+        <label asp-for="EmpUniqueId" class="control-label">EmpUniqueId</label>
+        <input asp-for="EmpUniqueId" id="EmpUniqueId" class="form-control" />
+        <span asp-validation-for="EmpUniqueId" class="text-danger"></span>
+    </div> *@
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="ProjectName"> Project Name :</label>
+                            <select asp-for="ProjectName" class="form-control">
+                                <option value="">-- Select Project Name --</option>
+                                <option value=""></option>
+
+                            </select>
+                            <span asp-validation-for="ProjectName" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Category"> Category :</label>
+                            <select asp-for="Category" class="form-control">
+                                <option value="">-- Select Category --</option>
+                                <option value=""></option>
+
+                            </select>
+                            <span asp-validation-for="Category" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="AssignedTo"> Assigned To:</label>
+                            <select asp-for="AssignedTo" class="form-control">
+                                <option value="">-- Select Assigned To--</option>
+                                <option value="Pending"></option>
+                              
+                            </select>
+                            <span asp-validation-for="AssignedTo" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="CreateDate" class="control-label">Create Date</label>
+                            <input asp-for="CreateDate" type="date" id="CreateDate" class="form-control" />
+                            <span asp-validation-for="CreateDate" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="DueDate" class="control-label"> DueDate</label>
+                            <input asp-for="DueDate" type="date" id="DueDate" class="form-control" />
+                            <span asp-validation-for="DueDate" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Status">Task Status:</label>
+                            <select asp-for="Status" class="form-control">
+                                <option value="">-- Select Task Status--</option>
+                                <option value="Pending">Pending</option>
+                                <option value="Done">Done</option>
+                                <option value="Dropped">Dropped</option>
+                            </select>
+                            <span asp-validation-for="Status" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label asp-for="Description" class="control-label">Description </label>
+                            <input asp-for="Description" type="text" id="Description" class="form-control" />
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+                    </div>
+                </div>
+                <br />
+                <div class="form-group">
+                    <button type="submit" class="btn btn-success">Save</button>
+                    <button type="reset" class="btn btn-danger">Clear</button>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+

@@ -1,0 +1,100 @@
+﻿@model IEnumerable<TaskManagementSystem.Entities.Model.TaskRegister>
+
+@{
+    ViewData["Title"] = "Employees  List";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+
+@{
+    if (@TempData["Message"] != "")
+    {
+        <script>
+            window.onload = function () {
+                if ("@TempData["Type"]" == "1") {
+                    Swal.fire("Success", "@TempData["Message"]", "success");
+                }
+                if ("@TempData["Type"]" == "2") {
+                    Swal.fire("Warning", "@TempData["Message"]", "warning");
+                }
+                if ("@TempData["Type"]" == "3") {
+                    Swal.fire("Sorry", "@TempData["Message"]", "error");
+                }
+            }
+        </script>
+    }
+}
+
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title">Task List</h4>
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Create" class="btn btn-primary btn-sm text-white waves-effect waves-primary custom-button">
+                    <i class="fa fa-plus-circle"></i> New Task Add
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped" id="inspectionsTable">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th>S.No.</th>
+                        <th>Id</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>CreateDate</th>
+                        <th>DueDate</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int counter = 1;
+                        foreach (var task in Model)
+                        {
+                            <tr>
+                                <td>@counter</td>
+                                <td>@task.Id</td>
+                                <td>@task.Name</td>
+                                <td>@task.Description</td>
+                                <td>@task.CreateDate</td>
+                                <td>@task.DueDate</td>
+                                <td>@task.Status</td>
+
+
+
+
+                                <td>
+
+                                    <a asp-action="Edit" asp-route-id="@task.Id" class="btn btn-sm btn-warning">
+                                        Edit
+                                    </a>
+                                    <form asp-action="Delete" asp-route-id="@task.Id" method="post" style="display:inline-block;">
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('क्या आप वाकई इस रिकॉर्ड को हटाना चाहते हैं?');">
+                                            Delete
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                            counter++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center">कोई  नहीं मिला</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+

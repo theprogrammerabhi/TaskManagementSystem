@@ -1,0 +1,99 @@
+﻿@model IEnumerable<TaskManagementSystem.Entities.Model.EmployeeRegistration>
+
+@{
+    ViewData["Title"] = "Employees  List";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+
+@{
+    if (@TempData["Message"] != "")
+    {
+        <script>
+            window.onload = function () {
+                if ("@TempData["Type"]" == "1") {
+                    Swal.fire("Success", "@TempData["Message"]", "success");
+                }
+                if ("@TempData["Type"]" == "2") {
+                    Swal.fire("Warning", "@TempData["Message"]", "warning");
+                }
+                if ("@TempData["Type"]" == "3") {
+                    Swal.fire("Sorry", "@TempData["Message"]", "error");
+                }
+            }
+        </script>
+    }
+}
+
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title">Employee List</h4>
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Create" class="btn btn-primary btn-sm text-white waves-effect waves-primary custom-button">
+                    <i class="fa fa-plus-circle"></i> New Employee Add 
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped" id="inspectionsTable">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th>S.No.</th>
+                       <th>EmployeeId</th>
+                        <th>UserName</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int counter = 1;
+                        foreach (var employee in Model)
+                        {
+                            <tr>
+                                <td>@counter</td>
+                                <td>@employee.EmployeeId</td>
+                                <td>@employee.UserName</td>
+                                <td>@employee.Name</td>
+                                <td>@employee.Designation</td>
+
+                              
+
+
+
+                                <td>
+
+                                    <a asp-action="Edit" asp-route-id="@employee.EmployeeId" class="btn btn-sm btn-warning">
+                                        Edit
+                                    </a>
+                                    <form asp-action="Delete" asp-route-id="@employee.EmployeeId" method="post" style="display:inline-block;">
+                                        <button type="submit" class="btn btn-sm btn-danger"
+                                                onclick="return confirm('Are you sure you want to delete this employee?');">
+                                            <i class="fa fa-trash"></i> Delete
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                            counter++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center">कोई निरीक्षण रिकॉर्ड नहीं मिला</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+    

@@ -1,0 +1,97 @@
+﻿@model TaskManagementSystem.Entities.Model.EmployeeRegistration;
+
+@{
+    ViewData["Title"] = "Create Employee Record";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between bg-galaxy-transparent">
+            <h4 class="mb-sm-0"></h4>
+            <div class="=page-title-right">
+                <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item">
+                        <span>Home</span>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="#ProcurementPages" data-bs-toggle="collapse" role="button" aria-expanded="false"><span>Master </span></a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="#PRQTransaction" data-bs-toggle="collapse" onclick="SidebarToggle('ProcurementPages')" role="button" aria-expanded="false"><span>Employee Registration </span></a></li>
+
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title"> Employee Registration </h4>
+
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Index" class="btn btn-primary  btn-sm text-white waves-effect waves-primary custom-button"><i class="fa fa-arrow-circle-left"></i> Back to List</a>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="card-body">
+
+        <fieldset>
+            <legend> Employee Registration  </legend>
+            <form asp-action="Create" id="FormGramPanchayat" class="pt_upld_page_frm">
+
+
+                @Html.AntiForgeryToken()
+                @* 
+    <div class="form-group">
+        <label asp-for="EmpUniqueId" class="control-label">EmpUniqueId</label>
+        <input asp-for="EmpUniqueId" id="EmpUniqueId" class="form-control" />
+        <span asp-validation-for="EmpUniqueId" class="text-danger"></span>
+    </div> *@
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="UserName" class="control-label">UserName</label>
+                            <input asp-for="UserName" id="UserName" class="form-control" placeholder=" Enter a UserName" />
+                            <span asp-validation-for="UserName" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Name" class="control-label">Name</label>
+                            <input asp-for="Name" id="MiddleName" class="form-control" placeholder="Enter a  Name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Designation" class="control-label">Designation</label>
+                            <input asp-for="Designation" id="LastName" class="form-control" placeholder="Enter a Designation" />
+                            <span asp-validation-for="Designation" class="text-danger"></span>
+                        </div>
+                    </div>
+                 
+                </div>
+                <br />
+                <div class="form-group">
+                    <button type="submit" class="btn btn-success">Save</button>
+                    <button type="reset" class="btn btn-danger">Clear</button>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

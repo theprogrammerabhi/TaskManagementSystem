@@ -1,0 +1,19 @@
+﻿.RightAlign {
+    text-align: right;
+}
+
+.CenterAlign {
+    text-align: center;
+}
+
+.Scut {
+    color: blue;
+}
+
+.spnOpeningBal {
+    color: green;
+}
+
+.RptLedgerHeader {
+    font-size: 16px !important;
+}

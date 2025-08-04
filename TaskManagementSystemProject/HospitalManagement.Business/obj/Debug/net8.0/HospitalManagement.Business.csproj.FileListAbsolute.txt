@@ -1,0 +1,5 @@
+C:\Users\welcome\source\repos\HospitalManagement.Business\obj\Debug\net8.0\HospitalManagement.Business.csproj.AssemblyReference.cache
+C:\Users\welcome\source\repos\HospitalManagement.Business\obj\Debug\net8.0\HospitalManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\welcome\source\repos\HospitalManagement.Business\obj\Debug\net8.0\HospitalManagement.Business.AssemblyInfoInputs.cache
+C:\Users\welcome\source\repos\HospitalManagement.Business\obj\Debug\net8.0\HospitalManagement.Business.AssemblyInfo.cs
+C:\Users\welcome\source\repos\HospitalManagement.Business\obj\Debug\net8.0\HospitalManagement.Business.csproj.CoreCompileInputs.cache

@@ -1,0 +1,93 @@
+﻿@model IEnumerable<TaskManagementSystem.Entities.Model.ProjectTypeMaster>
+
+@{
+    ViewData["Title"] = "Employees  List";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+
+@{
+    if (@TempData["Message"] != "")
+    {
+        <script>
+            window.onload = function () {
+                if ("@TempData["Type"]" == "1") {
+                    Swal.fire("Success", "@TempData["Message"]", "success");
+                }
+                if ("@TempData["Type"]" == "2") {
+                    Swal.fire("Warning", "@TempData["Message"]", "warning");
+                }
+                if ("@TempData["Type"]" == "3") {
+                    Swal.fire("Sorry", "@TempData["Message"]", "error");
+                }
+            }
+        </script>
+    }
+}
+
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title">Task List</h4>
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Create" class="btn btn-primary btn-sm text-white waves-effect waves-primary custom-button">
+                    <i class="fa fa-plus-circle"></i> New Project Add
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped" id="inspectionsTable">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th>S.No.</th>
+                        <th>ProjectId</th>
+                        <th>ProjectName</th>
+                        <th>Category</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int counter = 1;
+                        foreach (var ProjectType in Model)
+                        {
+                            <tr>
+                                <td>@counter</td>
+                                <td>@ProjectType.ProjectId</td>
+                                <td>@ProjectType.ProjectName</td>
+                                <td>@ProjectType.Category</td>
+
+
+
+                             <td>
+
+                                    <a asp-action="Edit" asp-route-id="@ProjectType.ProjectId" class="btn btn-sm btn-warning">
+                                        Edit
+                                    </a>
+                                    <form asp-action="Delete" asp-route-id="@ProjectType.ProjectId" method="post" style="display:inline-block;">
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('क्या आप वाकई इस रिकॉर्ड को हटाना चाहते हैं?');">
+                                            Delete
+                                        </button>
+                                    </form>
+                                </td> 
+                            </tr>
+                            counter++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center">कोई  नहीं मिला</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+

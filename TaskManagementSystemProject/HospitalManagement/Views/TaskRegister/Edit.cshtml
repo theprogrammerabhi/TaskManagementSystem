@@ -1,0 +1,124 @@
+﻿@model TaskManagementSystem.Entities.Model.TaskRegister;
+
+@{
+    ViewData["Title"] = "Create Employee Record";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+
+
+<script>
+    if ("@TempData["Message"]" != "") {
+        window.onload = function () {
+            if ("@TempData["Type"]" == "1") {
+                Swal.fire("Success", "@TempData["Message"]", "success");
+            }
+            if ("@TempData["Type"]" == "2") {
+                Swal.fire("Warning", "@TempData["Message"]", "warning");
+            }
+            if ("@TempData["Type"]" == "3") {
+                Swal.fire("Sorry", "@TempData["Message"]", "error");
+            }
+        }
+    }
+</script>
+
+<div class="row">
+    <div class="col-12">
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between bg-galaxy-transparent">
+            <h4 class="mb-sm-0"></h4>
+            <div class="=page-title-right">
+                <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item">
+                        <span>Home</span>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="#ProcurementPages" data-bs-toggle="collapse" role="button" aria-expanded="false"><span>Master </span></a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="#PRQTransaction" data-bs-toggle="collapse" onclick="SidebarToggle('ProcurementPages')" role="button" aria-expanded="false"><span>Employee Registration </span></a></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title">Edit Task</h4>
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Index" class="btn btn-primary btn-sm text-white waves-effect waves-primary custom-button"><i class="fa fa-arrow-circle-left"></i> Back to List</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <fieldset>
+            <legend>Edit Task Details</legend>
+            <form asp-action="Edit" id="FormTaskEdit" class="pt_upld_page_frm">
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="Id" />
+
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Name" class="control-label">Name</label>
+                            <input asp-for="Name" id="Name" class="form-control" placeholder="Enter Name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Description" class="control-label">Description</label>
+                            <input asp-for="Description" id="Description" class="form-control" placeholder="Enter Description" />
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="CreateDate" class="control-label">Create Date</label>
+                            <input asp-for="CreateDate" type="date" id="CreateDate" class="form-control" />
+                            <span asp-validation-for="CreateDate" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="DueDate" class="control-label">Due Date</label>
+                            <input asp-for="DueDate" type="date" id="DueDate" class="form-control" />
+                            <span asp-validation-for="DueDate" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Status">Task Status:</label>
+                            <select asp-for="Status" class="form-control">
+                                <option value="">-- Select Status --</option>
+                                <option value="Pending">Pending</option>
+                                <option value="Done">Done</option>
+                                <option value="Dropped">Dropped</option>
+                            </select>
+                            <span asp-validation-for="Status" class="text-danger"></span>
+                        </div>
+                    </div>
+                </div>
+                <br />
+                <div class="form-group">
+                    <button type="submit" class="btn btn-success">Update</button>
+                    <button type="reset" class="btn btn-danger">Reset</button>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        // Any additional JavaScript for the edit page can go here
+        $(document).ready(function() {
+            // You might want to add specific initialization for the edit page
+        });
+    </script>
+}

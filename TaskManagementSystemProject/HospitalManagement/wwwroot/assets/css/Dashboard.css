@@ -1,0 +1,593 @@
+﻿
+.card-body {
+    margin-top: 0px;
+}
+
+.widget-cards {
+    border-radius: 19px;
+    border: 1px solid #321e463b;
+}
+
+.widget-card {
+    border-radius: 10px;
+    border: 1px solid #321e4614;
+}
+
+.s0 {
+    opacity: .05;
+    fill: #000;
+    height: 100%;
+}
+
+.border-radius-2 {
+    border-radius: 2rem;
+}
+
+#DvcircularOrdersList .card-body {
+    background: #f2f2f2;
+}
+
+.row {
+    margin-bottom: 0.5rem;
+}
+
+.h-100 {
+    height: 95% !important;
+}
+
+.fontBold {
+    font-size: larger;
+    font-weight: 400;
+}
+
+body {
+    background-color: #465bb16b;
+}
+
+
+.table25 tr th, .table25 tr td {
+    max-width: 25%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+table tr td, table tr th {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.avatar-title {
+    font-size: 15px;
+}
+
+.bg-border {
+    border: 1px solid #688a8f !important;
+}
+
+    .bg-border i {
+        color: #688a8f;
+    }
+
+.card-main {
+    border-radius: 2.5rem !important;
+    /*border: 2px solid #000000;*/
+    border: 2px solid #ff6f09;
+}
+
+    .card-main .card-header:first-child {
+        border-radius: 2.5rem 2.5rem 0rem 0rem !important;
+    }
+
+.card-title {
+    padding-left: 1rem;
+}
+
+.Circulerorder .card .card-body, .Circulerorder .card {
+    border-radius: 1.5rem !important;
+}
+
+#DvcircularOrdersList .card-body {
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+.img-thumbnail {
+    height: 210px !important;
+}
+
+
+
+.row::-webkit-scrollbar {
+    display: none; /* Hide scrollbar by default */
+}
+
+.row:hover::-webkit-scrollbar {
+    display: block; /* Show scrollbar on hover */
+    width: 5px;
+    background-color: #F5F5F5;
+}
+
+.row::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    background-color: #F5F5F5;
+    border-radius: 10px;
+}
+
+.row::-webkit-scrollbar-thumb {
+    border-radius: 1px;
+    background: #b194d0;
+}
+
+.circulerorder .list-group-flush.border-dashed .list-group-item {
+    /* background: #9ba1691f; */
+    border-radius: 5px;
+    margin-bottom: 0.2rem;
+    text-align: justify-all;
+    line-height: 1.5;
+}
+
+    .circulerorder .list-group-flush.border-dashed .list-group-item h6 {
+        line-height: 1.5;
+    }
+
+ul li:nth-child(even) {
+    background-color: #1e01560a;
+}
+
+.circulerorder .list-group-flush.border-dashed .list-group-item:nth-child(even) {
+    /*background-color: #e4e0ea;*/
+    background-color: #c8e6f1;
+}
+
+/*dsajkdhaslkjdha*/
+
+
+
+.profilecard {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    background-color: #321e46b3;
+    height: 120px;
+    position: relative;
+}
+
+.profile-img {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    background-color: #fff;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+}
+
+    .profile-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.profilecard .card-body {
+    padding: 70px 20px 20px;
+    text-align: center;
+}
+
+.card-header-p-8 {
+    padding: 8px;
+}
+
+/*PaySlip */
+
+.payslip {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.month-selector {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#monthButtons {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.month-button {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #fff;
+    cursor: pointer;
+    border-top: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+}
+
+    .month-button.active {
+        background-color: #f0f0f0;
+    }
+
+@media screen and (max-width: 600px) {
+    #monthButtons {
+        flex-wrap: wrap;
+    }
+
+    .month-button {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .month-button {
+        width: 100%;
+    }
+}
+
+.month-button:hover {
+    background-color: #ddd;
+}
+
+.month-button.active {
+    /* Style for the active month button */
+    /*background-color: #ff5722;*/ /* Example: Red for the active month */
+    background-color: #3cd188;
+    color: #fff;
+}
+
+.net-payment {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.amount {
+    font-size: 36px;
+    font-weight: bold;
+    color: #e53e3e;
+}
+
+.label {
+    color: #718096;
+}
+
+.salary-details {
+    margin-bottom: 20px;
+}
+
+.salary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.view-all-button {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .view-all-button:hover {
+        background-color: #c53030;
+    }
+
+
+/*Birthday Design*/
+
+
+
+.month-display {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+
+.week {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+
+.day {
+    text-align: center;
+}
+
+.day-name {
+    font-size: 12px;
+    color: #666;
+}
+
+.day-number {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px auto 0;
+}
+
+.current-day {
+    color: white;
+    background-color: #e74c3c;
+    border-radius: 50%;
+}
+
+.arrow {
+    cursor: pointer;
+    font-size: 20px;
+    color: #666;
+}
+
+.birthdays {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.person {
+    width: 32%;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 0.5rem;
+}
+/*
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    position: relative;
+}
+
+    .avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+.name {
+    font-size: 14px;
+}*/
+.birthdays.avtar-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+    .avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+.name {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.check {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #2ecc71;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .check::after {
+        content: '✓';
+        color: white;
+        font-size: 10px;
+    }
+
+
+.send-greetings {
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+    .send-greetings:hover {
+        background-color: #c0392b;
+    }
+
+.week {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #fff;
+    cursor: pointer;
+    border-top: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+.simplebar-content .list-group-flush > .list-group-item {
+    border-radius: 5px;
+}
+
+
+
+.userinfodata {
+    font-size: 1.2em !important;
+}
+
+.userinfoItem {
+    font-size: 0.9em !important;
+    font-weight: 500;
+}
+
+@media screen and (min-width: 1396px) and (max-width: 1712px) {
+    .img-thumbnail {
+        height: 165px !important;
+    }
+
+    .userinfodata {
+        font-size: 1.0em ;
+    }
+
+    .userinfoItem {
+        font-size: 0.8em !important;
+        font-weight: 500;
+    }
+    .card-title{
+        font-size:16px;
+    }
+}
+
+
+/*Event Calendar */
+.crm-widget .card-body {
+    margin: -.3rem 0 -1rem 0;
+    padding: 0 .5rem;
+    height: 100%;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between
+}
+
+.card {
+    overflow: hidden;
+    --vz-card-cap-padding-y: 0.5rem;
+}
+
+
+.offcanvas.offcanvas-custom.show .simplebar-content-wrapper {
+    visibility: visible;
+}
+
+.offcanvas.offcanvas-custom .simplebar-content-wrapper {
+    visibility: hidden;
+}
+
+.offcanvas-custom {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-right: var(--vz-gray-600) solid 1px;
+    border-radius: var(--vz-border-radius);
+    padding-bottom: 1rem;
+    /* Adjust width as needed */
+    height: 100%;
+    z-index: 100;
+    visibility: hidden;
+    background-color: var(--vz-body-bg);
+    transition: visibility 0.3s ease-in-out, transform 0.3s ease-in-out;
+    transform: translateX(-100%);
+}
+
+.crm-widget .card-header-border {
+    border-top: 0.5rem solid #321e46;
+    border-radius: 30px 30px 0 0 !important;
+    height: 30px;
+}
+
+
+.crm-widget .text-muted {
+    margin-bottom: 0rem;
+    font-weight: bold;
+    opacity: 1 !important;
+    color: var(--vz-primary) !important;
+}
+
+.crm-widget .card-body {
+    /*margin: -.3rem 0 -1rem 0;*/
+    padding: 0 .5rem;
+    height: 100%;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between
+}
+
+
+
+.fc .fc-toolbar.fc-header-toolbar {
+    margin: 0px
+}
+
+.fc .fc-daygrid-day-top {
+    justify-content: right;
+}
+
+.fc .fc-toolbar h2 {
+    font-size: 1.3em
+}
+
+.fc th, .fc .fc-button {
+    margin-top:5px;
+    margin-bottom:5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fc .fc-daygrid-day-number {
+    font-size: 18px;
+/*    width: 35px;*/
+/*    height: 35px;*/
+    font-weight: 600;
+}
+
+.fc-daygrid-event-harness .fc-daygrid-event{
+    font-size:0.7em;
+}
+
+.card.card-main.card-sub {
+    height: 100%;
+}

@@ -1,0 +1,14 @@
+C:\Users\welcome\source\repos\HospitalManagement.Entities\bin\Debug\net8.0\HospitalManagement.Entities.deps.json
+C:\Users\welcome\source\repos\HospitalManagement.Entities\bin\Debug\net8.0\HospitalManagement.Entities.runtimeconfig.json
+C:\Users\welcome\source\repos\HospitalManagement.Entities\bin\Debug\net8.0\HospitalManagement.Entities.dll
+C:\Users\welcome\source\repos\HospitalManagement.Entities\bin\Debug\net8.0\HospitalManagement.Entities.pdb
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.csproj.AssemblyReference.cache
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.AssemblyInfoInputs.cache
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.AssemblyInfo.cs
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.csproj.CoreCompileInputs.cache
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.dll
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\refint\HospitalManagement.Entities.dll
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.pdb
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\HospitalManagement.Entities.genruntimeconfig.cache
+C:\Users\welcome\source\repos\HospitalManagement.Entities\obj\Debug\net8.0\ref\HospitalManagement.Entities.dll

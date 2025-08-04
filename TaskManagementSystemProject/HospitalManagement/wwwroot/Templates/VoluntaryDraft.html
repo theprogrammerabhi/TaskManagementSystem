@@ -1,0 +1,173 @@
+﻿﻿
+<html>
+<head>
+    <style>
+        .header-table {
+            width: 100%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+            .header-table th, .header-table td {
+                border: 1px solid #ddd;
+                padding: 5px;
+                text-align: left;
+                font-size: 8pt;
+            }
+
+            .header-table th {
+                background-color: transparent; /* Set background color of the upper table headers */
+            }
+
+        .main-table {
+            width: 100%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+            .main-table th, .main-table td {
+                border: 1px solid #ddd;
+                padding: 5px;
+                text-align: center;
+                font-size: 8pt;
+            }
+
+            .main-table th {
+                background-color: #f2f2f2; /* Set background color of the main table headers */
+            }
+
+        .bold-center {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        #logo {
+            position: absolute;
+            top: 2px;
+            left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="logo">
+        <img src="{{ImageLogo}}">
+    </div>
+    <div style="text-align: center; font-size: 20pt;">लोक शिक्षण संचालनालय मध्य प्रदेश.</div>
+    <div style="text-align: center; font-size: 20pt;">गौतम नगर, भोपाल - 462021.</div><br>
+    <div style="text-align: center;font-size: 10pt;">स्वैच्छिक स्थानांतरण के लिए आवदेन -सह घोषणा पत्र </div>
+
+    <hr style="height: 0.5px; border-width: 1px; color: black; background-color: black" />
+
+    <div class="bold-center">:: <span>ई-सेवा पुस्तिका अनुसार व्यक्तिगत जानकारी</span> :: </div>
+
+
+    <table class="header-table" text-align="center">
+        <tr>
+            <th>आवेदन क्रमांक:</th>
+            <td>{{TransferRequestNumber}}</td>
+            <th>आवेदन दिनाँक :</th>
+            <td>{{TransferApplyDate}}</td>
+        </tr>
+        <tr>
+            <th>कर्मचारी का नाम</th>
+            <td>{{EmployeeName}}</td>
+            <th>यूनिक आई.डी</th>
+            <td>{{EmpUniqueId}}</td>
+        </tr>
+        <tr>
+            <th>पदनाम</th>
+            <td>{{Designation}}</td>
+            <th>क्षेत्र</th>
+            <td>{{Area}}</td>
+        </tr>
+        <tr>
+            <th>ज़िला (कोड)</th>
+            <td>{{DistrictName}}</td>
+            <th>विकासखण्ड (कोड)</th>
+            <td>{{BlockName}}</td>
+        </tr>
+        <tr>
+            <th>संकुल का नाम (कोड)</th>
+            <td>{{SankulCodeandName}}</td>
+            <th>वर्तमान कार्यालय/संस्था/विद्यालय का नाम (कोड)</th>
+            <td>{{SchoolUdiseandName}}</td>
+        </tr>
+        <tr>
+            <th>जन्मतिथि</th>
+            <td>{{Dob}}</td>
+            <th>आयु (वर्तमान की स्थिति में)</th>
+            <td>{{Age}}</td>
+        </tr>
+        <tr>
+            <th>शैक्षणिक योग्यता</th>
+            <td>{{ProfessionalQualification}}</td>
+            <th>पैनल</th>
+            <td>{{PanelName}}</td>
+        </tr>
+        <tr>
+            <th>वर्तमान संस्था में पदस्थी दिनांक</th>
+            <td>{{PostingDate}}</td>
+            <th>कुल अवधि वर्षो में</th>
+            <td>{{DurationinYears}}</td>
+        </tr>
+        <br>
+    </table>
+    <div class="bold-center"><span>:: गंभीर बीमारी,निःशक्तता एवं वैवाहिक स्थिति की जानकारी ::</span> </div>
+    <table class="header-table" text-align="center">
+        <tr>
+            <th>क्या आप गंभीर बीमारी से पीड़ित हैं</th>
+            <td>{{SeriousIllness}}</td>
+            <th>गंभीर बीमारी का प्रकार</th>
+            <td>{{NameOfIllness}}</td>
+        </tr>
+        <tr>
+            <th>विकलांगता की स्थिति</th>
+            <td>{{Disable}}</td>
+            <th>विकलांगता प्रतिशत</th>
+            <td>{{DisabilityPercentage}}</td>
+        </tr>
+        <tr>
+            <th>क्या जीवनसाथी सेवा में है</th>
+            <td>{{SpouseInService}}</td>
+            <th>जीवनसाथी का नाम</th>
+            <td>{{SpouseName}}</td>
+        </tr>
+        <tr>
+            <th>जीवनसाथी का पद</th>
+            <td>{{SpousePost}}</td>
+            <th>जीवनसाथी का विभाग</th>
+            <td>{{SpouseDepartment}}</td>
+        </tr>
+        <tr>
+            <th>स्थानांतरण चाहने का कारण</th>
+            <td>{{TranferSeekingReason}}</td>
+            <th>जीवनसाथी के कार्यालय का पता</th>
+            <td>{{SpouseOfficeAddress}}</td>
+        </tr>
+    </table>
+
+    <div style="font-size: 15pt;text-align: center;"> :: विकल्प की जानकारी  :: </div>
+    <table class="main-table" text-align="center">
+        <tr>
+            <th>Priority No</th>
+            <th>District (Code)</th>
+            <th>Block (Code)</th>
+            <!--<th>Sankul Name(Code)</th>-->
+            <th>School Name (UDISE Code)</th>
+            <th>Post Code</th>
+            <th>Panel Name</th>           
+        </tr>
+        {{LocationRows}}
+    </table>
+    <br>
+    <div style="font-size: 15pt;text-align: center;"> :: घोषणा :: </div>
+    <p style="font-size: 8pt;">
+        मै प्रमाणित करता / करती हूं कि उपरोक्त जानकारी मेरे ज्ञान व विश्वास से एवं दस्तावेजों के अनुसार सत्य है,किसी भी प्रकार की असत्य एवं त्रुटिपूर्ण जानकारी पाए जाने पर मेरा आवेदन / स्थानांतरण रद्द कर दिया जावेगा और मेरे विरुद्ध अनुशासनात्मक कार्यवाही के लिए सक्षम अधिकारी स्वंत्र होंगे।
+    </p>
+    <div style="text-align: right;">
+        हस्ताक्षर <br>
+        {{EmployeeName}}
+    </div>
+</body>
+</html>

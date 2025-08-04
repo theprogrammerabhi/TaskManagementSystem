@@ -1,0 +1,118 @@
+﻿@model TaskManagementSystem.Entities.Model.ProjectTypeMaster;
+
+@{
+    ViewData["Title"] = "Create Employee Record";
+    Layout = "~/Views/Shared/_MainMaster.cshtml";
+}
+<script>
+    if ("@TempData["Message"]" != "") {
+        window.onload = function () {
+            if ("@TempData["Type"]" == "1") {
+                Swal.fire("Success", "@TempData["Message"]", "success");
+            }
+            if ("@TempData["Type"]" == "2") {
+                Swal.fire("Warning", "@TempData["Message"]", "warning");
+            }
+            if ("@TempData["Type"]" == "3") {
+                Swal.fire("Sorry", "@TempData["Message"]", "error");
+            }
+        }
+    }
+</script>
+<div class="row">
+    <div class="col-12">
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between bg-galaxy-transparent">
+            <h4 class="mb-sm-0"></h4>
+            <div class="=page-title-right">
+                <ol class="breadcrumb m-0">
+                    <li class="breadcrumb-item">
+                        <span>Home</span>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="#ProcurementPages" data-bs-toggle="collapse" role="button" aria-expanded="false"><span>Master </span></a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="#PRQTransaction" data-bs-toggle="collapse" onclick="SidebarToggle('ProcurementPages')" role="button" aria-expanded="false"><span>Employee Registration </span></a></li>
+
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card mt-3 shadow">
+    <div class="card-header">
+        <div class="row">
+            <div class="col-lg-6">
+                <h4 class="card-title"> Project Type Master </h4>
+
+            </div>
+            <div class="col-lg-6 text-end">
+                <a asp-action="Index" class="btn btn-primary  btn-sm text-white waves-effect waves-primary custom-button"><i class="fa fa-arrow-circle-left"></i> Back to List</a>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="card-body">
+
+        <fieldset>
+            <legend> Project Type Master </legend>
+            <form asp-action="Create" id="FormGramPanchayat" class="pt_upld_page_frm">
+
+
+                @Html.AntiForgeryToken()
+                @* 
+    <div class="form-group">
+        <label asp-for="EmpUniqueId" class="control-label">EmpUniqueId</label>
+        <input asp-for="EmpUniqueId" id="EmpUniqueId" class="form-control" />
+        <span asp-validation-for="EmpUniqueId" class="text-danger"></span>
+    </div> *@
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="ProjectId" class="control-label">Project Id</label>
+                            <input asp-for="ProjectId" id="Name" class="form-control" placeholder=" Enter a Project Id" />
+                            <span asp-validation-for="ProjectId" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="ProjectName" class="control-label">Project Name</label>
+                            <input asp-for="ProjectName" id="Name" class="form-control" placeholder=" Enter a Project Name" />
+                            <span asp-validation-for="ProjectName" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label asp-for="Category" class="control-label">Category Name</label>
+                            <input asp-for="Category" id="Name" class="form-control" placeholder=" Enter a Category Name" />
+                            <span asp-validation-for="Category" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mt-5">
+                        <div class="form-group form-check">
+                            <label class="form-check-label">
+                                <input class="form-check-input" asp-for="IsActive" checked="checked" /> Status
+                                <small>(Active/InActive)</small>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <br />
+                <div class="form-group">
+                    <button type="submit" class="btn btn-success">Save</button>
+                    <button type="reset" class="btn btn-danger">Clear</button>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
